@@ -75,7 +75,7 @@ chonp — kumipre7@gmail.com
 ---
 
 Adobe および Illustrator は、Adobe Inc. の米国およびその他の国における登録商標または商標です。
-接線ツールは作者が独自に開発したもので、Adobe Inc. が提供・保証・サポートするものではありません。
+接線ツールは個人が制作したもので、Adobe Inc. が提供・保証・サポートするものではありません。
 
 ---
 
@@ -156,4 +156,4 @@ Bug reports and suggestions will be taken into consideration.
 ---
 
 Adobe and Illustrator are either registered trademarks or trademarks of Adobe Inc. in the United States and/or other countries.
-TangentTool was developed independently by the author and is not provided, endorsed, or supported by Adobe Inc.
+TangentTool was created by an individual and is not provided, endorsed, or supported by Adobe Inc.
