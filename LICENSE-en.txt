@@ -1,0 +1,30 @@
+TangentTool License
+
+By installing or using TangentTool (the "Software"), you agree to the following.
+
+1. Scope of Use
+   - One license covers up to two computers, for commercial or non-commercial use. Three or more computers
+     require licenses for the number of computers.
+   - When you replace a computer, you may use the Software on the new one after removing it from the old one.
+   - All rights in the artwork you create belong to you.
+
+2. Prohibited
+   - Transferring, redistributing, selling, or lending the Software
+   - Modifying or reverse engineering the Software
+
+3. Disclaimer
+   - The Software is provided "as is", without warranty of any kind. Save your work before using it.
+   - Damages are limited to the price paid, except in cases of the author's willful misconduct or gross negligence.
+
+4. Information
+   - The Software does not collect or send any information. To confirm the installation, it uses information
+     specific to your computer only on that computer.
+
+5. Other
+   - Adobe Inc. does not provide, warrant, or support the Software and has no liability for it.
+   - Comply with the export control laws of Japan and the United States. Use by the U.S. Government is subject
+     to 48 C.F.R. §12.212 or §227.7202.
+   - This license is governed by the laws of Japan.
+   - Adobe and Illustrator are trademarks of Adobe Inc.
+
+Author: chonp  kumipre7@gmail.com
